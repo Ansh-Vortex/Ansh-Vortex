@@ -4,7 +4,7 @@
 
 **Full-Stack Developer · Web Apps, Systems & Open Source**
 
-[GitHub](https://github.com/Ansh-Vortex) · [anshvortex.me](https://www.anshvortex.me) · [Telegram](https://t.me/highoncodes) · [Instagram](https://instagram.com/anshvortex) · [Email](mailto:anshguptavortex@gmail.com)
+[GitHub](https://github.com/Ansh-Vortex) · [anshx.tech](https://anshx.tech) · [Telegram](https://t.me/zuckcodes) · [Instagram](https://instagram.com/anshvortex) · [Email](mailto:anshguptavortex@gmail.com)
 
 </div>
 
@@ -28,12 +28,12 @@ Open-source, browser-first personal cloud drive & GoFile-style public file-shari
 
 | Project | Description | Link |
 | :--- | :--- | :--- |
-| **[Fylune](https://github.com/Ansh-Vortex/fylune)** | Personal cloud workspace & public CDN file sharing over Telegram MTProto | [github.com/Ansh-Vortex/fylune](https://github.com/Ansh-Vortex/fylune) |
+| **[Fylune](https://github.com/Ansh-Vortex/fylune)** | Personal cloud workspace & public CDN file sharing over Telegram MTProto | [GitHub](https://github.com/Ansh-Vortex/fylune) |
+| **[Readme Maker](https://github.com/Ansh-Vortex/Readme-Maker)** | Generator for clean GitHub repository and profile READMEs | [Live](https://readme-maker.anshvortex.me/) · [GitHub](https://github.com/Ansh-Vortex/Readme-Maker) |
 | **[Optivai](https://optivai.in)** | Personalized AI study & tutoring platform | [optivai.in](https://optivai.in) |
-| **[Readme Maker](https://readme-maker.anshvortex.me/)** | Generator for clean GitHub repository and profile READMEs | [readme-maker.anshvortex.me](https://readme-maker.anshvortex.me/) |
-| **[Game Analyzer](https://github.com/Ansh-Vortex/Game-Analyzer)** | Match analysis and telemetry tooling | [github.com/Ansh-Vortex/Game-Analyzer](https://github.com/Ansh-Vortex/Game-Analyzer) |
-| **[LoveLens](https://github.com/Ansh-Vortex/LoveLens)** | Interactive web experience & media application | [github.com/Ansh-Vortex/LoveLens](https://github.com/Ansh-Vortex/LoveLens) |
-| **[Vortex Advance RAT](https://github.com/Ansh-Vortex/Vortex-Advance-RAT)** | Systems & remote administration research project | [github.com/Ansh-Vortex/Vortex-Advance-RAT](https://github.com/Ansh-Vortex/Vortex-Advance-RAT) |
+| **[Game Analyzer](https://github.com/Ansh-Vortex/Game-Analyzer)** | Match analysis and telemetry tooling | [GitHub](https://github.com/Ansh-Vortex/Game-Analyzer) |
+| **[LoveLens](https://github.com/Ansh-Vortex/LoveLens)** | Interactive web experience & media application | [GitHub](https://github.com/Ansh-Vortex/LoveLens) |
+| **[Vortex Advance RAT](https://github.com/Ansh-Vortex/Vortex-Advance-RAT)** | Systems & remote administration research project | [GitHub](https://github.com/Ansh-Vortex/Vortex-Advance-RAT) |
 
 ---
 
@@ -48,6 +48,6 @@ Open-source, browser-first personal cloud drive & GoFile-style public file-shari
 
 <div align="center">
 
-<sub>Reach out at <a href="mailto:anshguptavortex@gmail.com">anshguptavortex@gmail.com</a> or <a href="https://t.me/highoncodes">@highoncodes</a></sub>
+<sub>Reach out at <a href="mailto:anshguptavortex@gmail.com">anshguptavortex@gmail.com</a> or <a href="https://t.me/zuckcodes">@zuckcodes</a></sub>
 
 </div>
