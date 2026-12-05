@@ -1,100 +1,92 @@
 <div align="center">
 
-<a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=28&pause=1000&color=58A6FF&center=true&vCenter=true&width=600&lines=Ansh%20Gupta%20%7C%20Full%20Stack%20Developer" alt="Typing SVG" /></a>
+# Ansh Gupta
 
-![Profile Views](https://komarev.com/ghpvc/?username=Ansh-Vortex&color=blueviolet&style=flat-square) ![Followers](https://img.shields.io/github/followers/Ansh-Vortex?style=flat-square&color=blue)
+**Full-Stack Developer · Systems, Web Apps & Telegram Infrastructure**
 
-[![GitHub](https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Ansh-Vortex) [![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://instagram.com/anshvortex) [![Telegram](https://img.shields.io/badge/Telegram-2CA5E0?style=for-the-badge&logo=telegram&logoColor=white)](https://t.me/highoncodes) [![Website](https://img.shields.io/badge/Website-4285F4?style=for-the-badge&logo=google-chrome&logoColor=white)](www.anshvortex.me)
+Building fast web applications, MTProto/Bot systems, developer tools, and open-source software.
+
+[![GitHub](https://img.shields.io/badge/GitHub-Ansh--Vortex-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/Ansh-Vortex)
+[![Portfolio](https://img.shields.io/badge/Portfolio-anshvortex.me-0969DA?style=flat-square&logo=googlechrome&logoColor=white)](https://www.anshvortex.me)
+[![Telegram](https://img.shields.io/badge/Telegram-@highoncodes-26A5E4?style=flat-square&logo=telegram&logoColor=white)](https://t.me/highoncodes)
+[![Instagram](https://img.shields.io/badge/Instagram-@anshvortex-E4405F?style=flat-square&logo=instagram&logoColor=white)](https://instagram.com/anshvortex)
+[![Email](https://img.shields.io/badge/Email-anshguptavortex%40gmail.com-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:anshguptavortex@gmail.com)
 
 </div>
 
 ---
 
-## 🚀 About Me
+## About
 
-Self-taught Full Stack Developer from India building Telegram bots, web applications, APIs, OSINT tools, and automation systems. I focus on creating scalable, production-ready solutions used by real users.
+- **Focus:** Web applications, TypeScript/Node.js backends, Telegram MTProto & Bot tooling, automation pipelines, and cloud infrastructure.
+- **Currently Exploring:** Distributed architecture, containerization, and system design.
+- **Open Source:** Open to collaborations on developer tools, self-hosted software, and web utilities.
+- **Offline:** Music, chess, and books.
 
-- 🔭 I'm currently working on **Web Apps, Telegram Bots, APIs & Open Projects**
-- 🌱 I'm currently learning **Cloud Architecture, DevOps & System Design**
-- 💬 Ask me about **JavaScript, Node.js, Python, APIs, Web Development & Automation**
-- 👯 I'm looking to collaborate on **Open Source Projects**
-- 🎮 Hobbies: **Music, Chess, Reading Books**
-- 📫 How to reach me: **anshguptavortex@gmail.com**
-- 🔗 Portfolio: **[www.anshvortex.me](www.anshvortex.me)**
+---
 
-## 🛠️ Tech Stack
-
-### 👨‍💻 Languages
-
-<p align="left">
-<img src="https://skillicons.dev/icons?i=js,ts,py,java,c,cpp,cs,go,rust,swift,kotlin,perl&theme=dark" alt="skills" />
-</p>
-
-### ⚛️ Frameworks & Libraries
-
-<p align="left">
-<img src="https://skillicons.dev/icons?i=react,nextjs,vue,nuxtjs,angular,svelte,nodejs,express,nestjs,django,flask,fastapi&theme=dark" alt="skills" /><br /><img src="https://skillicons.dev/icons?i=tailwind,pytorch,threejs&theme=dark" alt="skills" />
-</p>
-
-### 🛠 Tools & Platforms
-
-<p align="left">
-<img src="https://skillicons.dev/icons?i=git,github,gitlab,bitbucket,docker,aws,azure,gcp,vercel,heroku,cloudflare,firebase&theme=dark" alt="skills" /><br /><img src="https://skillicons.dev/icons?i=supabase,mongodb,mysql,linux,vscode,figma,notion&theme=dark" alt="skills" />
-</p>
-
-## 📊 GitHub Stats
+## Featured Projects
 
 <div align="center">
-  <table>
-    <tr>
-      <td>
-        <img width="100%" src="https://github-readme-stats-sigma-five.vercel.app/api?username=Ansh-Vortex&show_icons=true&theme=radical&hide_border=true" />
-      </td>
-      <td>
-        <img width="100%" src="https://github-readme-streak-stats-salesp07.vercel.app/?user=Ansh-Vortex&show_icons=true&theme=radical&hide_border=true" />
-      </td>
-    </tr>
-    <tr>
-      <td colspan="2" align="center">
-        <img src="https://github-readme-stats-sigma-five.vercel.app/api/top-langs/?username=Ansh-Vortex&layout=compact&theme=radical&hide_border=true&langs_count=8" />
-      </td>
-    </tr>
-  </table>
+  <a href="https://github.com/Ansh-Vortex/fylune">
+    <img width="48%" src="https://github-readme-stats-sigma-five.vercel.app/api/pin/?username=Ansh-Vortex&repo=fylune&bg_color=0d111700&border_color=30363d&title_color=58a6ff&text_color=8b949e&icon_color=58a6ff" alt="Fylune" />
+  </a>
+  <a href="https://github.com/Ansh-Vortex/Readme-Maker">
+    <img width="48%" src="https://github-readme-stats-sigma-five.vercel.app/api/pin/?username=Ansh-Vortex&repo=Readme-Maker&bg_color=0d111700&border_color=30363d&title_color=58a6ff&text_color=8b949e&icon_color=58a6ff" alt="Readme Maker" />
+  </a>
+  <br />
+  <a href="https://github.com/Ansh-Vortex/Game-Analyzer">
+    <img width="48%" src="https://github-readme-stats-sigma-five.vercel.app/api/pin/?username=Ansh-Vortex&repo=Game-Analyzer&bg_color=0d111700&border_color=30363d&title_color=58a6ff&text_color=8b949e&icon_color=58a6ff" alt="Game Analyzer" />
+  </a>
+  <a href="https://github.com/Ansh-Vortex/LoveLens">
+    <img width="48%" src="https://github-readme-stats-sigma-five.vercel.app/api/pin/?username=Ansh-Vortex&repo=LoveLens&bg_color=0d111700&border_color=30363d&title_color=58a6ff&text_color=8b949e&icon_color=58a6ff" alt="LoveLens" />
+  </a>
 </div>
 
-
-## 🐍 Contribution Snake
-
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/platane/platane/output/github-contribution-grid-snake-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/platane/platane/output/github-contribution-grid-snake.svg" />
-    <img alt="Snake animation" src="https://raw.githubusercontent.com/platane/platane/output/github-contribution-grid-snake.svg" />
-  </picture>
-</p>
-
-## 💼 Featured Projects
-<p align="center">
-  <a href="https://github.com/Ansh-Vortex/Readme-Maker"><img width="48%" src="https://github-readme-stats-sigma-five.vercel.app/api/pin/?username=Ansh-Vortex&repo=Readme-Maker&theme=radical&hide_border=true" /></a>
-  <a href="https://github.com/Ansh-Vortex/Vortex-Advance-RAT"><img width="48%" src="https://github-readme-stats-sigma-five.vercel.app/api/pin/?username=Ansh-Vortex&repo=Vortex-Advance-RAT&theme=radical&hide_border=true" /></a>
-  <a href="https://github.com/Ansh-Vortex/Game-Analyzer"><img width="48%" src="https://github-readme-stats-sigma-five.vercel.app/api/pin/?username=Ansh-Vortex&repo=Game-Analyzer&theme=radical&hide_border=true" /></a>
-  <a href="https://github.com/Ansh-Vortex/LoveLens"><img width="48%" src="https://github-readme-stats-sigma-five.vercel.app/api/pin/?username=Ansh-Vortex&repo=LoveLens&theme=radical&hide_border=true" /></a>
-</p>
-
-| Project | Description | Link |
-|:--------|:------------|:----:|
-| **Optivai** | Your Personal AI-Tutor | [![Visit](https://img.shields.io/badge/Visit-4285F4?style=flat-square&logo=googlechrome&logoColor=white)](https://optivai.in) |
-| **Readme Maker** | Make Professional GitHub Readme Effortlessly | [![Visit](https://img.shields.io/badge/Visit-4285F4?style=flat-square&logo=googlechrome&logoColor=white)](https://readme-maker.anshvortex.me/) |
-| **Osint Tool** | A Powerful Telegram Osint Bot | [![Visit](https://img.shields.io/badge/Visit-4285F4?style=flat-square&logo=googlechrome&logoColor=white)](https://t.me/vortexpaidosint_bot) |
-
-## 💭 Dev Quote
-
-<p align="center">
-  <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical" />
-</p>
+| Project | Summary | Link |
+| :--- | :--- | :--- |
+| **Fylune** | Browser-first personal cloud drive & GoFile-style file sharing powered by Telegram MTProto | [GitHub](https://github.com/Ansh-Vortex/fylune) |
+| **Optivai** | Personalized AI study & tutoring platform | [optivai.in](https://optivai.in) |
+| **Readme Maker** | Interactive generator for structured GitHub repository & profile READMEs | [readme-maker.anshvortex.me](https://readme-maker.anshvortex.me/) |
+| **OSINT Tool** | Automated intelligence & lookup bot on Telegram | [@vortexpaidosint_bot](https://t.me/vortexpaidosint_bot) |
+| **Vortex Advance RAT** | Systems & remote administration tooling research | [GitHub](https://github.com/Ansh-Vortex/Vortex-Advance-RAT) |
 
 ---
 
-<p align="center">
-  <strong>Thanks for visiting!</strong> ⭐ Star my repos if you like them!
-</p>
+## Tech Stack
+
+| Domain | Technologies |
+| :--- | :--- |
+| **Languages** | TypeScript, JavaScript, Python, Go, Rust, C / C++, Java, C#, Swift, Kotlin, Perl |
+| **Frontend & UI** | React, Next.js, Vue / Nuxt, Angular, Svelte, Tailwind CSS, Three.js |
+| **Backend & AI** | Node.js, Express, NestJS, Django, Flask, FastAPI, PyTorch |
+| **Data & Infra** | Docker, AWS, GCP, Azure, Vercel, Cloudflare, Supabase, MongoDB, MySQL, Firebase, Linux |
+
+<details>
+<summary>Visual Icon Grid</summary>
+<br />
+
+![Languages](https://skillicons.dev/icons?i=ts,js,py,go,rust,cpp,c,java,cs,swift,kotlin,perl&theme=dark)
+![Frameworks](https://skillicons.dev/icons?i=react,nextjs,vue,nuxtjs,svelte,angular,nodejs,express,nestjs,django,flask,fastapi,tailwind,pytorch,threejs&theme=dark)
+![Tools](https://skillicons.dev/icons?i=docker,git,github,vercel,cloudflare,aws,gcp,azure,supabase,mongodb,mysql,firebase,linux,figma&theme=dark)
+
+</details>
+
+---
+
+## GitHub Activity
+
+<div align="center">
+  <img height="170" src="https://github-readme-stats-sigma-five.vercel.app/api?username=Ansh-Vortex&show_icons=true&bg_color=0d111700&border_color=30363d&title_color=58a6ff&text_color=8b949e&icon_color=58a6ff" alt="GitHub Stats" />
+  <img height="170" src="https://github-readme-streak-stats-salesp07.vercel.app/?user=Ansh-Vortex&background=0d111700&border=30363d&ring=58a6ff&fire=58a6ff&currStreakLabel=58a6ff&sideLabels=c9d1d9&dates=8b949e&currStreakNum=ffffff&sideNums=ffffff" alt="GitHub Streak" />
+  <br />
+  <img src="https://github-readme-stats-sigma-five.vercel.app/api/top-langs/?username=Ansh-Vortex&layout=compact&langs_count=8&bg_color=0d111700&border_color=30363d&title_color=58a6ff&text_color=8b949e" alt="Top Languages" />
+</div>
+
+---
+
+<div align="center">
+
+[Portfolio](https://www.anshvortex.me) · [GitHub](https://github.com/Ansh-Vortex) · [Telegram](https://t.me/highoncodes) · [anshguptavortex@gmail.com](mailto:anshguptavortex@gmail.com)
+
+</div>
